@@ -28,7 +28,7 @@ local DATA = getgenv().AFW_DATA
 -- auto execute al teleport
 if queue_on_teleport then
     queue_on_teleport(game:HttpGet(
-        "https://pastebin.com/raw/REEMPLAZA_ESTO"
+        "https://raw.githubusercontent.com/davidsebas348-hub/Text359/refs/heads/main/Text359.lua"
     ))
 end
 
